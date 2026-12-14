@@ -1,63 +1,40 @@
 <p align="center">
-  <a href="https://sifat.email">
-    <img src="./assets/banner.svg" alt="Sifat Ahmed — A little curiosity. A lot of building." width="100%"/>
-  </a>
+  <a href="https://sifat.email"><img src="./assets/banner.svg" alt="A little curiosity. A lot of building. I'm Sifat, a self-taught developer from Bangladesh." width="100%"></a>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=17&duration=2800&pause=900&color=C34424&center=true&vCenter=true&width=620&lines=Hi%2C+I'm+Sifat+%F0%9F%91%8B;I+build+apps%2C+play+with+AI+and+run+my+own+servers;Right+now%3A+making+SyncAura+better+every+week;New%3A+Cognova+Mail%2C+FrameNest+and+BOS+are+online;Always+learning+something+new" alt="Typing intro"/>
+  <a href="https://sifat.email"><b>sifat.email</b></a> &nbsp;·&nbsp; <a href="https://sifat.codes">sifat.codes</a> &nbsp;·&nbsp; <a href="mailto:hello@sifat.email">hello@sifat.email</a> &nbsp;·&nbsp; <a href="https://instagram.com/sifat.ahmed_">Instagram</a>
 </p>
+
+I taught myself to code by taking things apart and building my own version. Now I make apps, train small language models, and run the servers it all lives on.
+
+## What I'm building
 
 <p align="center">
-  <a href="https://sifat.email"><img src="https://img.shields.io/badge/Portfolio-sifat.email-252621?style=flat-square&labelColor=F6F4EE" alt="Portfolio"/></a>
-  <a href="https://sifat.codes"><img src="https://img.shields.io/badge/Code_side-sifat.codes-3B4FA8?style=flat-square&labelColor=F6F4EE" alt="sifat.codes"/></a>
-  <a href="mailto:hello@sifat.email"><img src="https://img.shields.io/badge/Say_hi-hello%40sifat.email-C34424?style=flat-square&labelColor=F6F4EE" alt="Email"/></a>
-  <img src="https://img.shields.io/badge/From-Bangladesh-66675F?style=flat-square&labelColor=F6F4EE" alt="Bangladesh"/>
+  <a href="https://syncaura.site"><img src="./assets/cards/syncaura.webp" alt="SyncAura: chats, calls, to-dos and notes in one app. On Google Play." width="49%"></a>
+  <a href="https://bos.sifat.codes"><img src="./assets/cards/bos.webp" alt="BOS: point of sale, stock, payroll and accounts. Open source." width="49%"></a>
+  <a href="https://mail.sifat.codes"><img src="./assets/cards/cognova-mail.webp" alt="Cognova Mail: email that lives on your own server. Private preview." width="49%"></a>
+  <a href="https://agent.sifat.cloud"><img src="./assets/cards/si-agent.webp" alt="SI-Agent: my own AI assistant, in Bangla and English. In development." width="49%"></a>
+  <a href="https://about.sifat.cloud/en/"><img src="./assets/cards/sifat-cloud.webp" alt="Sifat.cloud: the platform that hosts my projects. Live." width="49%"></a>
+  <a href="https://cognova.sifat.codes"><img src="./assets/cards/cognova.webp" alt="CogNova: Bangla-first language models. Research." width="49%"></a>
 </p>
 
----
+**Try one now:** [SyncAura on Google Play](https://play.google.com/store/apps/details?id=com.syncaura.app) · [SyncAura on the web](https://app.syncaura.site) · [Cognova Mail demo](https://mail-demo.sifat.codes)
 
-### ✳ A little about me 
+## Code you can read
 
-I taught myself to code, and honestly, I'm still learning every day.
+- **[Bos](https://github.com/hellosifat-dev/Bos)**: the whole business app. Laravel, React and PostgreSQL, MIT licensed.
+- **[pocketlinux-m13](https://github.com/hellosifat-dev/pocketlinux-m13)**: Debian running natively on a Samsung Galaxy M13. Experimental.
+- **Website collections**: [portfolios](https://github.com/hellosifat-dev/portfolio-websites), [businesses](https://github.com/hellosifat-dev/business-websites), [products](https://github.com/hellosifat-dev/product-websites) and [SaaS](https://github.com/hellosifat-dev/saas-websites). See them all live on [sifat.codes](https://sifat.codes).
 
-I like taking things apart to see how they work, then building my own version. That's how I ended up making apps, playing with AI, and running my own servers instead of just using someone else's.
+The other apps are in private repositories. I'm happy to walk you through them.
 
-Most of my code is private for now, but [BOS](https://github.com/hellosifat-dev/Bos) and the project websites below are open source, and I'm happy to show you around the rest. If something here catches your eye, just say hi.
+## What I work with
 
-### ✳ What I'm building
+**Apps and web:** TypeScript, React, React Native, Next.js, Node.js, Laravel  
+**Servers and data:** Go, PostgreSQL, MySQL, Redis, Docker, Linux  
+**AI:** Python, PyTorch, training and running my own models
 
-<p>
-  <a href="https://www.syncaura.site/"><img src="./assets/syncaura/card.svg" alt="SyncAura — Chat, work and discover in one app. Visit syncaura.site" width="49%"/></a>
-  <a href="https://about.sifat.cloud/en/"><img src="./assets/sifatcloud/card.svg" alt="Sifat.cloud — Your own cloud, no server skills needed. Visit about.sifat.cloud" width="49%"/></a>
-  <a href="https://cognova.sifat.codes/"><img src="./assets/cognova/card.svg" alt="CogNova 3.0 — A Bangla-first language model, built from scratch. Visit cognova.sifat.codes" width="49%"/></a>
-  <a href="https://mail.sifat.codes/"><img src="./assets/cognovamail/card.svg" alt="Cognova Mail — Your email, on your own server. Visit mail.sifat.codes" width="49%"/></a>
-  <a href="https://framenest.sifat.codes/"><img src="./assets/framenest/card.svg" alt="FrameNest — Create. Connect. Earn in Bangladesh. Visit framenest.sifat.codes" width="49%"/></a>
-  <a href="https://bos.sifat.codes/"><img src="./assets/bos/card.svg" alt="BOS — Run the whole business from one screen. Visit bos.sifat.codes" width="49%"/></a>
-  <a href="https://agent.sifat.codes/"><img src="./assets/siagent/card.svg" alt="SI-Agent — My own AI assistant, in Bangla and English. Visit agent.sifat.codes" width="49%"/></a>
-</p>
+Got an idea, or a question about any of this? [Say hi](mailto:hello@sifat.email).
 
-### ✳ Where to find them
-
-<table>
-  <tr><th align="left">Project</th><th align="left">What it is</th><th align="left">Website</th><th align="left">Site source</th></tr>
-  <tr><td><b>SyncAura</b></td><td>Chat, work and discover in one app</td><td><a href="https://www.syncaura.site/">syncaura.site</a></td><td><sub>private</sub></td></tr>
-  <tr><td><b>Sifat.cloud</b></td><td>A home for everything you build, on your own servers</td><td><a href="https://about.sifat.cloud/en/">about.sifat.cloud</a> · <a href="https://sifat.cloud/">panel</a></td><td><sub>private</sub></td></tr>
-  <tr><td><b>CogNova 3.0</b></td><td>A language model I'm building from scratch</td><td><a href="https://cognova.sifat.codes/">cognova.sifat.codes</a></td><td><a href="https://github.com/hellosifat-dev/cognova-site">cognova-site</a></td></tr>
-  <tr><td><b>Cognova Mail</b></td><td>Self-hosted email for people, teams and developers</td><td><a href="https://mail.sifat.codes/">mail.sifat.codes</a> · <a href="https://mail-demo.sifat.codes/">live demo</a></td><td><a href="https://github.com/hellosifat-dev/cognova-mail-site">cognova-mail-site</a></td></tr>
-  <tr><td><b>FrameNest</b></td><td>Video and creator platform for Bangladesh</td><td><a href="https://framenest.sifat.codes/">framenest.sifat.codes</a></td><td><a href="https://github.com/hellosifat-dev/framenest-site">framenest-site</a></td></tr>
-  <tr><td><b>BOS</b></td><td>Business OS: POS, inventory, HR and accounting</td><td><a href="https://bos.sifat.codes/">bos.sifat.codes</a></td><td><a href="https://github.com/hellosifat-dev/bos-site">bos-site</a> · <a href="https://github.com/hellosifat-dev/Bos">app</a></td></tr>
-  <tr><td><b>SI-Agent</b></td><td>My AI assistant, running on my own server</td><td><a href="https://agent.sifat.codes/">agent.sifat.codes</a></td><td><sub>private</sub></td></tr>
-</table>
-
-<p><sub>SI-Agent runs on my own server, so it only answers while that server is online. Want to see more? My portfolio lives on <a href="https://sifat.email">sifat.email</a>, and the developer version on <a href="https://sifat.codes">sifat.codes</a>.</sub></p>
-
-### ✳ Tools I use
-
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,express,php,laravel,python,docker,linux,sqlite,git&theme=light" alt="TypeScript, JavaScript, React, Node.js, Express, PHP, Laravel, Python, Docker, Linux, SQLite, Git"/>
-</p>
-
----
-
-<p align="center"><sub>© 2026 Sifat Ahmed · All rights reserved · Please don't reuse my photo, banner or screenshots without asking.</sub></p>
+<sub>© 2026 Sifat Ahmed. Please ask before reusing my photo, banner or screenshots.</sub>
