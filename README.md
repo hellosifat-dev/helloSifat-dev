@@ -1,12 +1,12 @@
 <p align="center">
-  <a href="https://sifat.email"><img src="./assets/banner.svg" alt="A little curiosity. A lot of building. I'm Sifat, a self-taught developer from Bangladesh." width="100%"></a>
+  <a href="https://sifat.email"><img src="./assets/banner.svg" alt="Sifat Ahmed. A little curiosity. A lot of building. I'm Sifat, a self-taught developer from Bangladesh." width="100%"></a>
 </p>
 
 <p align="center">
   <a href="https://sifat.email"><b>sifat.email</b></a> &nbsp;·&nbsp; <a href="https://sifat.codes">sifat.codes</a> &nbsp;·&nbsp; <a href="mailto:hello@sifat.email">hello@sifat.email</a> &nbsp;·&nbsp; <a href="https://instagram.com/sifat.ahmed_">Instagram</a>
 </p>
 
-I taught myself to code by taking things apart and building my own version. Now I make apps, train small language models, and run the servers it all lives on.
+I'm **Sifat Ahmed**, a full-stack developer from Narsingdi, Bangladesh. I taught myself to code by taking things apart and building my own version. Now I make apps, train small language models, and run the servers it all lives on.
 
 ## What I'm building
 
