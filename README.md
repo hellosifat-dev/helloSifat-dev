@@ -11,9 +11,9 @@ I'm **Sifat Ahmed**, a full-stack developer from Narsingdi, Bangladesh. I taught
 ## What I'm building
 
 <p align="center">
-  <a href="https://syncaura.site"><img src="./assets/cards/syncaura.webp" alt="SyncAura: chats, calls, to-dos and notes in one app. On Google Play." width="49%"></a>
-  <a href="https://bos.sifat.codes"><img src="./assets/cards/bos.webp" alt="BOS: point of sale, stock, payroll and accounts. Open source." width="49%"></a>
-  <a href="https://mail.sifat.codes"><img src="./assets/cards/cognova-mail.webp" alt="Cognova Mail: email that lives on your own server. Private preview." width="49%"></a>
+  <a href="https://sifat.email/work/syncaura.html"><img src="./assets/cards/syncaura.webp" alt="SyncAura: chats, calls, to-dos and notes in one app. On Google Play." width="49%"></a>
+  <a href="https://sifat.email/work/bos.html"><img src="./assets/cards/bos.webp" alt="BOS: point of sale, stock, payroll and accounts. Open source." width="49%"></a>
+  <a href="https://sifat.email/work/cognova-mail.html"><img src="./assets/cards/cognova-mail.webp" alt="Cognova Mail: email that lives on your own server. Private preview." width="49%"></a>
   <a href="https://agent.sifat.cloud"><img src="./assets/cards/si-agent.webp" alt="SI-Agent: my own AI assistant, in Bangla and English. In development." width="49%"></a>
   <a href="https://about.sifat.cloud/en/"><img src="./assets/cards/sifat-cloud.webp" alt="Sifat.cloud: the platform that hosts my projects. Live." width="49%"></a>
   <a href="https://cognova.sifat.codes"><img src="./assets/cards/cognova.webp" alt="CogNova: Bangla-first language models. Research." width="49%"></a>
