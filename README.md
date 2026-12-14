@@ -6,7 +6,7 @@
   <a href="https://sifat.email"><b>sifat.email</b></a> &nbsp;·&nbsp; <a href="https://sifat.codes">sifat.codes</a> &nbsp;·&nbsp; <a href="mailto:hello@sifat.email">hello@sifat.email</a> &nbsp;·&nbsp; <a href="https://instagram.com/sifat.ahmed_">Instagram</a>
 </p>
 
-I'm **Sifat Ahmed**, a full-stack developer from Narsingdi, Bangladesh. I taught myself to code by taking things apart and building my own version. Now I make apps, train small language models, and run the servers it all lives on.
+I'm **Sifat Ahmed (সিফাত আহমেদ)**, a full-stack software developer from Narsingdi, Bangladesh and the creator of [SyncAura](https://syncaura.site). My official personal portfolio is [sifat.email](https://sifat.email/), and my open-source website collection is [sifat.codes](https://sifat.codes/). I taught myself to code by taking things apart and building my own version. Now I make apps, train small language models, and run the servers it all lives on.
 
 ## What I'm building
 
